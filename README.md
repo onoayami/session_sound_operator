@@ -1,9 +1,10 @@
 # SESSION SOUND OPERATOR
 
-TRPGセッション・展示・イベントの進行中に、BGMと効果音（SE）を場面ごとに滑らかに切り替えるための、ブラウザで動くサウンドボードです。
+展示・イベント・TRPGセッションの進行中に、BGMと効果音（SE）を場面ごとに滑らかに切り替えるための、ブラウザで動くサウンドボードです。
 インストールも会員登録も不要です。
 
 **▶ すぐ使う：<https://onoayami.github.io/session_sound_operator/>**
+
 **⬇ ダウンロード版（オフライン用）：[session-sound-operator-v1.zip](https://github.com/onoayami/session_sound_operator/raw/main/session-sound-operator-v1.zip)**
 
 ![メイン画面](screenshot.png)
@@ -148,17 +149,4 @@ Web版でのみ使えます。自分のGoogle Cloudで発行したクライア�
 - 人に紹介するときは、ファイルではなくこのページのURLを共有してください。
 
 著作権は作者に帰属します。
-
 本ソフトは現状のまま提供します。利用によって生じた損害について、作者は責任を負いかねます。
-
-## 不具合の報告・お問い合わせ
-
-onojob12219@gmail.com
-お使いのPC、ブラウザの種類、起きたこと、直前の操作を書いていただけると助かります。
-
-## クレジット
-
-画面構成と操作方式は [Permille Fader](https://github.com/naokitakatani/permille-fader) を参考にしています。
-
----
-作者：permille_0219 ／ 版：v1
